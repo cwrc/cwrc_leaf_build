@@ -1,7 +1,7 @@
 {
     "variable": {
         "LEAF_VERSION": {
-            "default": "3.4.13"
+            "default": "3.4.14"
         }
     }
 }
